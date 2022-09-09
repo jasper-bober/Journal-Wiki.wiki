@@ -20,8 +20,7 @@ Sign bit is the 1 significant bit that all negative numbers have. “Most signif
 
 To convert an unsigned number with w-bits to a number with more than w bits, we simply add 0s to the left (Rukshani Athapathu). 
 
-59  = 0000 0000 0011 1011
-  10
+![Pic3](https://user-images.githubusercontent.com/112430968/189269685-b5a860a6-f77f-414c-8896-df4303e7bb3e.png)
 
 Use sign extension to change a two’s complement number with w bits to a word with more bits. 
 
