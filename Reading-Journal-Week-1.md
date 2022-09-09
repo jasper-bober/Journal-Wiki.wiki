@@ -2,23 +2,26 @@ A “base” or a “radix” is the number of different digits or combinations 
 
 The number system explanation was very confusing…
 
+![Pic1](https://user-images.githubusercontent.com/112430968/189269323-65aef7dc-a6ac-4504-beb9-f39c4786810c.png)
 
 
 Hexadecimal has 16 different values which uses 10 possible letters and numbers and a single digit can be expressed by 4 digits. 0x or 0X are used to represent hexadecimal numbers in operating systems like Java and C. 
 
+![Pic2](https://user-images.githubusercontent.com/112430968/189269437-b1081310-682c-449d-94e5-00cd0ee88a8d.png)
 
 For computers, a word is a unit of data with a definite length that a CPU can process quickly. In a work the leftmost bit is the most significant bit and the rightmost bit is called the least significant bit. 
 
 
 What are w bits???
 The range of unsigned bits are 
-
+0 to 2^w - 1
 
 Sign bit is the 1 significant bit that all negative numbers have. “Most significant bit has a negative weight” (Rukshani Athapathu). 
 
 To convert an unsigned number with w-bits to a number with more than w bits, we simply add 0s to the left (Rukshani Athapathu). 
 
-
+59  = 0000 0000 0011 1011
+  10
 
 Use sign extension to change a two’s complement number with w bits to a word with more bits. 
 
