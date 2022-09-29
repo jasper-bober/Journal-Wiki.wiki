@@ -1,0 +1,1 @@
+The only issue when going through the lab was the volatility challenge as none of the commands worked when typed in. Other than that, the lab was simple and easy to understand. 
