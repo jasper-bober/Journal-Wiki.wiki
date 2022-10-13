@@ -1,0 +1,3 @@
+No issues occurred while performing the lab. Did take a bit of time to do due to not realizing for part 2 that the budget was no longer required. 
+
+Learned while building PCs, there's more to observe and look out for than simply picking parts for the device. Ensuring the processor does not overclock and providing the parts that have the same ports that match the RAM. Especially worrying about the watts and the cooling system needed to help everything work in a stable manner. 
