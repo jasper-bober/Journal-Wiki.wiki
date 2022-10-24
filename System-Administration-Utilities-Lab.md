@@ -5,3 +5,7 @@ dir- Shows the list of tools that Sysinternals includes
 du /?- shows the different results that can happen from tools 
 
 pslist- lists the processes currently running on the device 
+
+whois- search websites/domains and shows the name of the serves connected with the domain, contact info, etc
+
+streams- can delete or recurse files with streams 
